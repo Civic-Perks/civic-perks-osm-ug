@@ -1,0 +1,141 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "UG",
+  "name": "Uganda"
+ },
+ "at": "2026-12-09T11:28:12Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 120348,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 11570,
+   "bytes": 899772,
+   "south": -2.5843,
+   "north": -0.5407
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 12183,
+   "bytes": 899753,
+   "south": -0.5407,
+   "north": 0.1683
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 12688,
+   "bytes": 899751,
+   "south": 0.1682,
+   "north": 0.3121
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 12307,
+   "bytes": 899768,
+   "south": 0.312,
+   "north": 0.3559
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 11917,
+   "bytes": 899762,
+   "south": 0.3558,
+   "north": 0.4874
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 11520,
+   "bytes": 899769,
+   "south": 0.4874,
+   "north": 0.8829
+  },
+  {
+   "file": "places/part-0007.json",
+   "count": 11709,
+   "bytes": 899744,
+   "south": 0.8828,
+   "north": 1.4786
+  },
+  {
+   "file": "places/part-0008.json",
+   "count": 11914,
+   "bytes": 899744,
+   "south": 1.4786,
+   "north": 2.6567
+  },
+  {
+   "file": "places/part-0009.json",
+   "count": 12169,
+   "bytes": 899786,
+   "south": 2.6567,
+   "north": 3.2435
+  },
+  {
+   "file": "places/part-0010.json",
+   "count": 12086,
+   "bytes": 899773,
+   "south": 3.2434,
+   "north": 3.6971
+  },
+  {
+   "file": "places/part-0011.json",
+   "count": 285,
+   "bytes": 21531,
+   "south": 3.697,
+   "north": 4.2468
+  }
+ ],
+ "bytes": 9019153,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 62898,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 13573,
+    "bytes": 899784,
+    "south": -1.4842,
+    "north": 0.1416
+   },
+   {
+    "file": "cities/part-0002.json",
+    "count": 13806,
+    "bytes": 899763,
+    "south": 0.1415,
+    "north": 0.7657
+   },
+   {
+    "file": "cities/part-0003.json",
+    "count": 13775,
+    "bytes": 899779,
+    "south": 0.7656,
+    "north": 1.3024
+   },
+   {
+    "file": "cities/part-0004.json",
+    "count": 14019,
+    "bytes": 899773,
+    "south": 1.3025,
+    "north": 2.7655
+   },
+   {
+    "file": "cities/part-0005.json",
+    "count": 7725,
+    "bytes": 498121,
+    "south": 2.7659,
+    "north": 4.1937
+   }
+  ],
+  "bytes": 4097220
+ },
+ "repository": "civic-perks-osm-ug",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
