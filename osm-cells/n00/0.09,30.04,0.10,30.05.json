@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":0.09,"west":30.04,"north":0.1,"east":30.05},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/452686832",0.09058,30.04471,"Bus","amenity/parking"],["node/11001734185",0.09375,30.04565,"MUHOKYA HC III","amenity/hospital"]]}

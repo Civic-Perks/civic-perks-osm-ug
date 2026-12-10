@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":0.34,"west":31.09,"north":0.35,"east":31.1},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6210483058",0.34003,31.09225,"Tank O8","amenity/water_point"],["node/5632803141",0.34564,31.09922,"Spring","man_made/water_well"]]}
