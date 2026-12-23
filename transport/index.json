@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "UG",
+  "name": "Uganda"
+ },
+ "at": "2026-12-23T16:14:50Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 468,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 468,
+   "bytes": 39870,
+   "south": -2.5188,
+   "north": 3.7781
+  }
+ ],
+ "bytes": 39870,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 13,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 13,
+    "bytes": 2187
+   }
+  ],
+  "bytes": 2187,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

@@ -4,8 +4,9 @@ The named places and the cities of **Uganda** (UG), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 120,348 places in 11 part(s) of this repository
+- 120,336 places in 11 part(s) of this repository
 - 62,898 cities, towns, villages and hamlets in 5 file(s) under `cities/`
+- 468 transport stops and 13 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -221,7 +222,7 @@ The cities and towns this repository names — **25 cities**, **223 towns** and 
 | Namokora | town | 3.3483 | 33.3344 |
 | Napak | town | 2.1168 | 34.2269 |
 | Ndagwe | town | -0.5339 | 31.3818 |
-| Ndeeba | town | -0.5186 | 31.4274 |
+| Ndeeba | town | -0.5186 | 31.4275 |
 | Ndeeba | town | 0.6204 | 32.6844 |
 | Ndejje | town | 0.6042 | 32.4753 |
 | Nebbi | town | 2.4785 | 31.0900 |
